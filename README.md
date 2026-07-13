@@ -151,6 +151,31 @@ CarPricePrediction/
     ├── BarTranmissionVsSP.png
     └── mostCommonCar.png
 ```
+# 📁 Application Versions
+
+This repository contains two versions of the Streamlit application:
+
+### app.py
+**Final Production Version**
+
+- Complete UI
+- Dashboard
+- Machine Learning Prediction
+- Analytics Dashboard
+- Dataset Explorer
+- Enhanced styling and user experience
+
+---
+
+### appv1.py
+**Basic Prototype**
+
+- Initial implementation of the application
+- Core prediction functionality
+- Simpler user interface
+- Created during the early development phase
+
+> **Note:** `app.py` is the recommended application to run.
 
 ---
 
