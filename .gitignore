@@ -1,16 +1,7 @@
-# Python
-__pycache__/     # Compiled Python cache folders
-*.pyc            # Compiled Python files
-
-# Jupyter Notebook
-.ipynb_checkpoints/   # Automatic notebook checkpoints
-
-# VS Code
-.vscode/         # Personal editor settings
-
-# Streamlit
-.streamlit/      # Local Streamlit configuration (if you create one)
-
-# Operating System
-.DS_Store        # macOS system file
-Thumbs.db        # Windows Explorer thumbnail cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.streamlit/
+.DS_Store
+Thumbs.db
