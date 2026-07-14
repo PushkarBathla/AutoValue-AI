@@ -1,6 +1,14 @@
 # 🚗 AutoValue AI
 ### Machine Learning Powered Used Car Price Prediction Dashboard
 
+# 🚗 AutoValue AI
+
+🌐 Live Demo:
+https://pushkarbathla-autovalue-ai-app-dez2hv.streamlit.app/
+
+💻 GitHub:
+https://github.com/PushkarBathla/AutoValue-AI
+
 AutoValue AI is an end-to-end Machine Learning project that predicts the selling price of used cars using historical vehicle data. The project compares multiple regression algorithms and deploys the best-performing model through an interactive Streamlit dashboard.
 
 ---
